@@ -192,7 +192,7 @@ LIMIT 50
 Connect with clickhouse-client:
 
 ```bash
-clickhouse-client --secure --host play.clickhouse.com --user explorer
+clickhouse-client --secure --host play.clickhouse.com --user play
 ```
 
 HTTPS interface: https://play.clickhouse.com/ (port 443)

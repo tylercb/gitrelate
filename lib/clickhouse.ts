@@ -87,7 +87,7 @@ const runQuery = async (
   query: string,
   signal?: AbortSignal
 ): Promise<string> => {
-  const url = "https://play.clickhouse.com/?user=explorer";
+  const url = "https://play.clickhouse.com/?user=play";
   const request = createRequestSignal(30000, signal); // 30 second timeout
 
   try {

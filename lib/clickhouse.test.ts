@@ -107,7 +107,7 @@ describe("ClickHouse utilities", () => {
       const result = await fetchDataFromClickHouse("SELECT * FROM test");
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://play.clickhouse.com/?user=explorer",
+        "https://play.clickhouse.com/?user=play",
         {
           method: "POST",
           headers: {
@@ -314,7 +314,7 @@ describe("ClickHouse utilities", () => {
       const result = await fetchStarTotals(["owner/repo1", "owner/repo2"]);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://play.clickhouse.com/?user=explorer",
+        "https://play.clickhouse.com/?user=play",
         expect.objectContaining({
           method: "POST",
           body: buildStarTotalsQuery(["owner/repo1", "owner/repo2"]),
